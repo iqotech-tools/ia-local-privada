@@ -52,10 +52,6 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File ".\Instalar-IA-Local.ps1
    ```powershell
    .\scripts\parchear-webui-db.ps1
    ```
-5. **Audita el estado del laboratorio**:
-   ```powershell
-   .\scripts\auditar-lab.ps1
-   ```
 6. Abre [http://127.0.0.1:3000](http://127.0.0.1:3000) y selecciona `qwen2.5-local:latest`.
 
 ## Estructura del Repositorio
@@ -73,25 +69,4 @@ ia-local-privada/
 │   ├── auditar-lab.ps1
 │   ├── importar-modelo.ps1
 │   ├── parchear-webui-db.ps1
-│   └── lab.example.ps1
-└── docs/
-    ├── diagnostico-y-correcciones.md
-    └── informe-tecnico-completo.md
 ```
-
-## Publicar en GitHub
-
-```powershell
-# Opcion A: con GitHub CLI (publico o --private para privado)
-gh auth login
-gh repo create ia-local-privada --public --source=. --remote=origin --push
-
-# Opcion B: con repositorio ya creado en https://github.com/new
-git remote add origin https://github.com/<TU_USUARIO>/ia-local-privada.git
-git push -u origin main
-```
-
-## Documentación Técnica
-
-- [docs/informe-tecnico-completo.md](docs/informe-tecnico-completo.md): informe completo de arquitectura, inventario, diagnóstico raíz, correcciones, runbook reproducible para humanos/IA y guía de publicación en GitHub.
-- [docs/diagnostico-y-correcciones.md](docs/diagnostico-y-correcciones.md): resumen ejecutivo del incidente de `builtin_tools` en Open WebUI v0.14.3 y métricas antes/después.
