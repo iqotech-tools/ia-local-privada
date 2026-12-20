@@ -29,6 +29,16 @@ flowchart LR
 
 ## Despliegue Rápido
 
+### Opción 1: Instalador automatizado en Windows (recomendado)
+
+Configura WSL2 (`.wslconfig` adaptativo), Docker Desktop, stack aislado, descarga/importación offline del GGUF con `num_ctx 4096`, parche de `builtin_tools=false` en `webui.db` y prueba funcional `/api/chat`:
+
+```powershell
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File ".\Instalar-IA-Local.ps1"
+```
+
+### Opción 2: Despliegue manual con Docker Compose
+
 1. **Coloca el modelo GGUF** en `modelos-cache/qwen2.5-3b-instruct-q4_k_m.gguf`.
 2. **Levanta el stack**:
    ```powershell
@@ -53,6 +63,7 @@ flowchart LR
 ```text
 ia-local-privada/
 ├── .gitignore
+├── Instalar-IA-Local.ps1
 ├── README.md
 ├── docker-compose.yml
 ├── modelos-cache/
