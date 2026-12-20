@@ -64,7 +64,8 @@ ia-local-privada/
 │   ├── parchear-webui-db.ps1
 │   └── lab.example.ps1
 └── docs/
-    └── diagnostico-y-correcciones.md
+    ├── diagnostico-y-correcciones.md
+    └── informe-tecnico-completo.md
 ```
 
 ## Publicar en GitHub
@@ -81,4 +82,5 @@ git push -u origin main
 
 ## Documentación Técnica
 
-Consulta [docs/diagnostico-y-correcciones.md](docs/diagnostico-y-correcciones.md) para el análisis completo del problema de `builtin_tools` en Open WebUI v0.14.3, métricas antes/después y criterios de validación.
+- [docs/informe-tecnico-completo.md](docs/informe-tecnico-completo.md): informe completo de arquitectura, inventario, diagnóstico raíz, correcciones, runbook reproducible para humanos/IA y guía de publicación en GitHub.
+- [docs/diagnostico-y-correcciones.md](docs/diagnostico-y-correcciones.md): resumen ejecutivo del incidente de `builtin_tools` en Open WebUI v0.14.3 y métricas antes/después.
