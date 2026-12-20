@@ -1,0 +1,32 @@
+# Modelos binarios pesados (no subir a GitHub)
+*.gguf
+*.bin
+*.safetensors
+*.pt
+*.onnx
+modelos-cache/*
+!modelos-cache/.gitkeep
+!modelos-cache/Modelfile
+
+# Datos locales, bases de datos y secretos
+*.db
+*.sqlite
+*.sqlite3
+.webui_secret_key
+.env
+.env.*
+!.env.example
+
+# Claves SSH y scripts personales con IPs o rutas locales
+*.pem
+*.key
+*.ppk
+id_*
+scripts/lab.ps1
+lab.ps1
+
+# Logs y archivos temporales
+*.log
+*.tmp
+.DS_Store
+Thumbs.db

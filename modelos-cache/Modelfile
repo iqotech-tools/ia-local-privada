@@ -1,0 +1,2 @@
+FROM /models/qwen2.5-3b-instruct-q4_k_m.gguf
+PARAMETER num_ctx 4096
